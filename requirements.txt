@@ -1,0 +1,9 @@
+scipy
+yfinance
+pandas
+numpy
+ta
+scikit-learn
+fpdf
+streamlit
+plotly
